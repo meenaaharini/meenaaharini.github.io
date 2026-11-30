@@ -224,3 +224,128 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* ---------- SKILLS GRID ---------- */
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.skill-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #a7f3d0;
+}
+
+.skill-card h3 {
+    color: #a7f3d0;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #9da7b3;
+    font-size: 14px;
+}
+
+
+/* ---------- EXPERIENCE GRID ---------- */
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.experience-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    border-color: #a7f3d0;
+}
+
+.experience-card h3 {
+    color: #a7f3d0;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.experience-card h4 {
+    color: #e6edf3;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.experience-date {
+    color: #8b949e;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+    color: #9da7b3;
+}
+
+.experience-card li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+
+/* ---------- CONTACT SECTION ---------- */
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.contact-links a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #161b22;
+    color: #a7f3d0;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-links a:hover {
+    background: #a7f3d0;
+    color: #0d1117;
+    transform: translateY(-3px);
+}
+
+
+/* ---------- SKILLS & EXPERIENCE: MOBILE ---------- */
+
+@media (max-width: 700px) {
+
+    .skill-grid,
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
