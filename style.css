@@ -349,3 +349,19 @@ footer {
 
 }
 
+/* ---------- CONTACT DETAILS ---------- */
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details p {
+    margin-bottom: 12px;
+    color: #9da7b3;
+}
+
+.contact-details strong {
+    color: #a7f3d0;
+    margin-right: 8px;
+}
+
