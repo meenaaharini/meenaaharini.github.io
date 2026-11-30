@@ -1,0 +1,156 @@
+/* ---------- BASIC RESET ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+/* ---------- NAVIGATION ---------- */
+
+header {
+    padding: 20px 8%;
+    border-bottom: 1px solid #21262d;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: #a7f3d0;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c9d1d9;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a7f3d0;
+}
+
+/* ---------- HERO SECTION ---------- */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 12%;
+}
+
+#home > p:first-child {
+    color: #a7f3d0;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+#home h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+#home h2 {
+    color: #a7f3d0;
+    font-size: clamp(20px, 3vw, 32px);
+    font-weight: normal;
+}
+
+#home p {
+    max-width: 650px;
+    margin: 15px 0;
+    color: #9da7b3;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+    color: #0d1117;
+    background: #a7f3d0;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    transform: translateY(-3px);
+    background: #86e7bd;
+}
+
+/* ---------- GENERAL SECTIONS ---------- */
+
+section:not(#home) {
+    padding: 80px 12%;
+    border-top: 1px solid #21262d;
+}
+
+section:not(#home) h2 {
+    color: #a7f3d0;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+section:not(#home) p {
+    color: #9da7b3;
+    max-width: 750px;
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #6e7681;
+    border-top: 1px solid #21262d;
+}
+
+/* ---------- MOBILE RESPONSIVENESS ---------- */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    #home {
+        padding: 60px 7%;
+    }
+
+    section:not(#home) {
+        padding: 60px 7%;
+    }
+
+}
